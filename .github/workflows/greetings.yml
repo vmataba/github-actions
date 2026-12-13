@@ -1,0 +1,10 @@
+name: Greetings
+on:
+    push:
+jobs:
+    greet:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Greeting Step
+              run: echo "Hello, welcom to Github Actions"
